@@ -109,7 +109,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/183861271?v=4",
     "description": "A full content Balatro mod where every joker is a Pokemon.",
-    "stars": 365,
+    "stars": 363,
     "repo_id": 867801260,
     "github_repo_url": "https://github.com/InertSteak/Pokermon"
   },
@@ -458,7 +458,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/109631006?v=4",
     "description": "typist - a keyboard driven UX mod for the poker rogue-lite game Balatro",
-    "stars": 30,
+    "stars": 29,
     "repo_id": 937939564,
     "github_repo_url": "https://github.com/kasimeka/balatro-typist-mod"
   },
@@ -5292,7 +5292,7 @@
     "author": "George The Rat",
     "downloadURL": "https://github.com/GeorgeTheRat/BundlesOfFun/archive/refs/heads/main.zip",
     "folderName": "George-The-Rat@Bundles-Of-Fun",
-    "version": "f1bc16f",
+    "version": "fd4e86f",
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/226023234?v=4",
     "description": "Something for everyone!",
