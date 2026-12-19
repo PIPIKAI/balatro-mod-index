@@ -67,7 +67,7 @@
     "author": "George The Rat",
     "downloadURL": "https://github.com/GeorgeTheRat/BundlesOfFun/archive/refs/heads/main.zip",
     "folderName": "George-The-Rat@Bundles-Of-Fun",
-    "version": "401e57c",
+    "version": "d26a3d9",
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/226023234?v=4",
     "description": "Something for everyone!",
@@ -207,7 +207,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/203642310?v=4",
     "description": "A vanilla-esque mod that aims to add new and faithful content to Balatro",
-    "stars": 26,
+    "stars": 27,
     "repo_id": 953911011,
     "github_repo_url": "https://github.com/crmykybord/Sculio"
   },
@@ -3104,7 +3104,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/122759859?v=4",
     "description": "A small-scale vanilla-style content mod for Balatro University!",
-    "stars": 81,
+    "stars": 82,
     "repo_id": 892386002,
     "github_repo_url": "https://github.com/GuilloryCraft/ExtraCredit"
   },
@@ -3481,7 +3481,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/149583568?v=4",
     "description": "Provide drag operation services for mobile Balatro",
-    "stars": 2,
+    "stars": 1,
     "repo_id": 1037209233,
     "github_repo_url": "https://github.com/Icecanno/Mobile_Balatro_Drag_Operation_Services"
   },
@@ -3760,7 +3760,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/54956345?v=4",
     "description": "Simulate the score you will get on the selected cards!",
-    "stars": 163,
+    "stars": 164,
     "repo_id": 775769353,
     "github_repo_url": "https://github.com/DivvyCr/Balatro-Preview"
   },
@@ -7314,11 +7314,11 @@
     "author": "InertSteak",
     "downloadURL": "https://github.com/InertSteak/Pokermon/archive/refs/heads/main.zip",
     "folderName": "Pokermon",
-    "version": "3baa33b",
+    "version": "6520123",
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/183861271?v=4",
     "description": "A full content Balatro mod where every joker is a Pokemon.",
-    "stars": 367,
+    "stars": 368,
     "repo_id": 867801260,
     "github_repo_url": "https://github.com/InertSteak/Pokermon"
   },
