@@ -67,7 +67,7 @@
     "author": "George The Rat",
     "downloadURL": "https://github.com/GeorgeTheRat/BundlesOfFun/archive/refs/heads/main.zip",
     "folderName": "George-The-Rat@Bundles-Of-Fun",
-    "version": "d26a3d9",
+    "version": "5f40245",
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/226023234?v=4",
     "description": "Something for everyone!",
@@ -146,7 +146,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/51133685?v=4",
     "description": "CardSleeves Balatro Mod",
-    "stars": 148,
+    "stars": 149,
     "repo_id": 825315947,
     "github_repo_url": "https://github.com/larswijn/CardSleeves"
   },
@@ -257,11 +257,11 @@
     "author": "SleepyG11",
     "downloadURL": "https://github.com/SleepyG11/HandyBalatro/archive/refs/heads/main.zip",
     "folderName": "SleepyG11@HandyBalatro",
-    "version": "020db35",
+    "version": "e8852da",
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/35398172?v=4",
     "description": "Quality of Life controls and keybinds for Balatro",
-    "stars": 160,
+    "stars": 161,
     "repo_id": 839389723,
     "github_repo_url": "https://github.com/SleepyG11/HandyBalatro"
   },
@@ -1272,7 +1272,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/83234016?v=4",
     "description": "Balatro mod with quality of life deck & UI optimizations",
-    "stars": 86,
+    "stars": 87,
     "repo_id": 824175635,
     "github_repo_url": "https://github.com/stupxd/Cartomancer"
   },
@@ -1714,7 +1714,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/56555833?v=4",
     "description": "A Balatro qol (quality of life) mod. Make mouse and gamepad more efficient and easier to use, effectively relieve finger pressure. I guess this maybe one of the most useful mods ;)",
-    "stars": 61,
+    "stars": 62,
     "repo_id": 768830481,
     "github_repo_url": "https://github.com/Kooluve/Better-Mouse-And-Gamepad"
   },
@@ -1770,7 +1770,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/55254209?v=4",
     "description": "Quality of life mod for Balatro",
-    "stars": 99,
+    "stars": 100,
     "repo_id": 825157359,
     "github_repo_url": "https://github.com/OceanRamen/Saturn"
   },
@@ -2274,7 +2274,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/193592290?v=4",
     "description": "A Balatro Modding Framework",
-    "stars": 1034,
+    "stars": 1035,
     "repo_id": 727742435,
     "github_repo_url": "https://github.com/Steamodded/smods"
   },
@@ -3459,7 +3459,7 @@
     "author": "Thor's Girdle",
     "downloadURL": "https://github.com/ThorsGirdle/Toxic-Stall/archive/refs/heads/main.zip",
     "folderName": "ToxicStall",
-    "version": "442ed83",
+    "version": "88b28de",
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/240432258?v=4",
     "description": "An addon for the Balatro mod Pokermon. Art for Toxic Enhancement, Black Sludge, and the mod Icon thanks to emmadenslemma",
@@ -3760,7 +3760,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/54956345?v=4",
     "description": "Simulate the score you will get on the selected cards!",
-    "stars": 164,
+    "stars": 165,
     "repo_id": 775769353,
     "github_repo_url": "https://github.com/DivvyCr/Balatro-Preview"
   },
@@ -4521,7 +4521,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/13772405?v=4",
     "description": "Simple Balatro mod that displays information such as modifiers or relevant hands, ranks or suits under Jokers.",
-    "stars": 189,
+    "stars": 190,
     "repo_id": 802691875,
     "github_repo_url": "https://github.com/nh6574/JokerDisplay"
   },
@@ -5904,7 +5904,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/206148545?v=4",
     "description": "A PvP Multiplayer Mod for Balatro",
-    "stars": 363,
+    "stars": 364,
     "repo_id": 767213283,
     "github_repo_url": "https://github.com/Balatro-Multiplayer/BalatroMultiplayer"
   },
@@ -7451,7 +7451,7 @@
     "automatic-version-check": true,
     "author_avatar_url": "https://avatars.githubusercontent.com/u/71861369?v=4",
     "description": "The Mario jokers and more from Cryptid Requires Cryptid",
-    "stars": 6,
+    "stars": 7,
     "repo_id": 896982410,
     "github_repo_url": "https://github.com/smg9000/Cryptid-MoreMarioJokers"
   },
